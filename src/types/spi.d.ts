@@ -16,9 +16,9 @@ type SPIOptions = {
   mode?: SPIMode;
   baudrate?: number;
   bitorder?: SPIBitOrder;
-  sck: Pin;
-  mosi: Pin;
-  miso: Pin;
+  sck?: Pin;
+  mosi?: Pin;
+  miso?: Pin;
 };
 
 declare module 'spi' {

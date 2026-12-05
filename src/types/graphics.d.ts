@@ -251,6 +251,9 @@ declare module 'graphics' {
       rotation?: Rotation;
       display?: (buffer: Uint8Array) => void;
     });
+
+    buffer: Uint8Array;
+
     display(): void;
   }
 }
