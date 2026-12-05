@@ -16,4 +16,4 @@ declare global {
   function noTone(pin: Pin): void;
 }
 
-export {}
+export {};

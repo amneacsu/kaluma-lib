@@ -34,4 +34,4 @@ declare global {
   const CHANGE = EventType.Change;
 }
 
-export {}
+export {};

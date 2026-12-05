@@ -18,4 +18,4 @@ declare global {
   function clearInterval(id: TimerID): void;
 }
 
-export {}
+export {};

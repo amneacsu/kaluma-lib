@@ -34,4 +34,4 @@ declare global {
   function pulseWrite(pin: Pin, startState: State, interval: number[]): number;
 }
 
-export {}
+export {};

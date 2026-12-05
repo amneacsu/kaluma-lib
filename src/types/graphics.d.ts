@@ -3,7 +3,7 @@ declare type Rotation = 0 | 1 | 2 | 3;
 declare module 'graphics' {
   type CustomFont = {
     bitmap: Uint8Array;
-    glyphs: Uint8Array;
+    glyphs?: Uint8Array;
     width: number;
     height: number;
     first: number;
@@ -39,7 +39,7 @@ declare module 'graphics' {
       rotation?: Rotation;
       setPixel?: (x: number, y: number, color: number) => void;
       fillRect?: (x: number, y: number, w: number, h: number, color: number) => void;
-    })
+    });
 
     /**
      * Returns screen width in pixels.
@@ -250,7 +250,7 @@ declare module 'graphics' {
       bpp?: 1 | 16;
       rotation?: Rotation;
       display?: (buffer: Uint8Array) => void;
-    })
+    });
     display(): void;
   }
 }

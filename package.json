@@ -7,13 +7,19 @@
     "build": "tsc",
     "watch": "tsc --watch",
     "start": "kaluma flash ./build/index.js --bundle --shell",
-    "flash": "npm run build && kaluma flash ./build/index.js --bundle"
+    "flash": "npm run build && kaluma flash ./build/index.js --bundle",
+    "lint": "eslint src"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "typescript": "^5.9.2",
-    "@kaluma/cli": "^1.3.0"
+    "@kaluma/cli": "^1.3.0",
+    "@stylistic/eslint-plugin": "5.2.3",
+    "@typescript-eslint/eslint-plugin": "8.69.0",
+    "@typescript-eslint/parser": "8.69.0",
+    "eslint": "9.39.5",
+    "jiti": "2.7.0",
+    "typescript": "^5.9.2"
   }
 }

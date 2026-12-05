@@ -77,14 +77,14 @@ export class ST7735 {
     // 3rd commands
     this.cmd(0xE0,             // Gamma adjustments (pos. polarity)
       [0x02, 0x1c, 0x07, 0x12,
-       0x37, 0x32, 0x29, 0x2d,
-       0x29, 0x25, 0x2B, 0x39,
-       0x00, 0x01, 0x03, 0x10]);
+        0x37, 0x32, 0x29, 0x2d,
+        0x29, 0x25, 0x2B, 0x39,
+        0x00, 0x01, 0x03, 0x10]);
     this.cmd(0xE1,             // Gamma adjustments (neg. polarity)
       [0x03, 0x1d, 0x07, 0x06,
-       0x2E, 0x2C, 0x29, 0x2D,
-       0x2E, 0x2E, 0x37, 0x3F,
-       0x00, 0x00, 0x02, 0x10]);
+        0x2E, 0x2C, 0x29, 0x2D,
+        0x2E, 0x2E, 0x37, 0x3F,
+        0x00, 0x00, 0x02, 0x10]);
     this.cmd(0x13);            // Normal display on
     delay(10);
     this.cmd(0x29);          // Main screen turn on
@@ -115,7 +115,7 @@ export class ST7735 {
           this.cmd(0x2B, [0, this.ystart, 0, this.height - 1 + this.ystart]); // row addr set
           this.cmd(0x2C, buffer); // write to RAM
           digitalWrite(this.cs, HIGH); // deselect
-        }
+        },
       });
     }
 
@@ -123,7 +123,7 @@ export class ST7735 {
   }
 
   getContext() {
-	   if (!this.context) {
+    if (!this.context) {
       this.context = new GraphicsContext(this.width, this.height, {
         rotation: this.rotation,
         setPixel: (x, y, c) => {
@@ -140,7 +140,7 @@ export class ST7735 {
           this.cmd(0x2C); // write to RAM
           this.spi.send(new Uint8Array([c>>8, c]), 5000, w * h);
           digitalWrite(this.cs, HIGH); // deselect
-        }
+        },
       });
     }
 

@@ -6,6 +6,6 @@ setInterval(() => {
   digitalWrite(led, digitalRead(led) ? 0 : 1); // Toggle LED state
 }, 500); // Blink every 500ms
 
-export {}
+export {};
 
 console.log('blink');

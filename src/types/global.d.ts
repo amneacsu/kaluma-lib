@@ -3,4 +3,4 @@ declare global {
   function seed(seed: number): void;
 }
 
-export {}
+export {};
